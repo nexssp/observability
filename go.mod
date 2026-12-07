@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/ncruces/go-sqlite3 v0.35.6
-	github.com/nexssp/flow v0.114.0
+	github.com/nexssp/flow v0.121.0
 	github.com/nexssp/kernel v1.0.0
 	github.com/prometheus/client_golang v1.25.0
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0
