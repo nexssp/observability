@@ -15,6 +15,7 @@ import (
 
 	"github.com/nexssp/flow/cli"
 	"github.com/nexssp/flow/compiler"
+	"github.com/nexssp/flow/native"
 	tracev1 "go.opentelemetry.io/proto/otlp/collector/trace/v1"
 	"google.golang.org/protobuf/proto"
 
@@ -137,6 +138,7 @@ func TestFlowAdapter_RequireInstrumentsNamedPipelineAndEventAndHostShutsDownOnce
 		t.Fatalf("create Flow bundle: %v", err)
 	}
 
+	cli.SetNativeFactories(native.Bundles, native.SelftestBundlesFrom)
 	code := cli.RunEmbeddedWithBundleFactoriesForRequirements(
 		context.Background(),
 		flowSource,
