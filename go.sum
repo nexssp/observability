@@ -52,8 +52,8 @@ github.com/ncruces/go-sqlite3-wasm/v6 v6.3.35401 h1:oaZQ/7pA15HbXFZygnqJ8P/2fy10
 github.com/ncruces/go-sqlite3-wasm/v6 v6.3.35401/go.mod h1:KG11ycVocsrsZ6OoNm4j2T7SKyzb/6ELHo0M+bAX50A=
 github.com/ncruces/julianday v1.0.0 h1:fH0OKwa7NWvniGQtxdJRxAgkBMolni2BjDHaWTxqt7M=
 github.com/ncruces/julianday v1.0.0/go.mod h1:Dusn2KvZrrovOMJuOt0TNXL6tB7U2E8kvza5fFc9G7g=
-github.com/nexssp/flow v0.133.0 h1:1Y0zJmXr3TICk0NGa7q38ojh8ZsiwKeYuNls2OwiSLo=
-github.com/nexssp/flow v0.133.0/go.mod h1:PhOZ4NRMQ7yd7O5bV559otPaKANBwu7W6xDiexj2fo8=
+github.com/nexssp/flow v0.139.4 h1:bCPOboK/XlMiWgpEmJ6fIpaRemJWxsV1SlXO+7DSytc=
+github.com/nexssp/flow v0.139.4/go.mod h1:PhOZ4NRMQ7yd7O5bV559otPaKANBwu7W6xDiexj2fo8=
 github.com/nexssp/kernel v1.1.2 h1:RUwjmNpbgk+GTIYUqSzHANfFbUSmz+CVhD3NkmTB5j0=
 github.com/nexssp/kernel v1.1.2/go.mod h1:mnbXcRAUfmgZls3cZmKpK54uHGfK0DtqmyZmLHf7ie0=
 github.com/nexssp/validation v0.7.2 h1:oYHzfS6YeQwio8lyUtKEu6F+55xBTnbULNOT7eLuxEk=
