@@ -22,6 +22,12 @@ func TestBundle_Contract(t *testing.T) {
 	if bundle.ID != nexssflow.ID {
 		t.Fatalf("ID = %q, want %q", bundle.ID, nexssflow.ID)
 	}
+	if !bundle.PrecompiledBareActionSafe {
+		t.Fatal("bundle must declare its pipeline wrapper safe for precompiled generated runners")
+	}
+	if runtime := compiler.RuntimeBundleFromBundle(bundle); len(runtime.PipelineWrappers) != 1 {
+		t.Fatalf("precompiled runtime bundle wrappers = %d, want the root-span wrapper", len(runtime.PipelineWrappers))
+	}
 	if len(bundle.Hooks) != 1 {
 		t.Fatalf("Hooks = %d, want 1", len(bundle.Hooks))
 	}

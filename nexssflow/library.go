@@ -127,7 +127,8 @@ func applyOverrides(cfg *obs.Config, overrides Config) {
 func buildBundle(provider *obs.Provider, shutdown func(context.Context) error) compiler.Bundle {
 	providerConfig := provider.Config()
 	return compiler.Bundle{
-		ID: ID,
+		ID:                        ID,
+		PrecompiledBareActionSafe: true,
 		Libraries: []action.Library{
 			{Name: eventLibrary, Actions: []action.AnyAction{newEventAction(provider)}},
 		},
